@@ -181,7 +181,8 @@ function gambarPeta(fitur) {
       '<strong>' + amankan(p[PENGATURAN.kolomNama]) + '</strong><br>' +
       'Jenis wilayah: ' + amankan(p[PENGATURAN.kolomKategori]) + '<br>' +
       PENGATURAN.labelNilai + ': ' + tulisAngka(nilai) + '<br>' +
-      PENGATURAN.labelNilaiKedua + ': ' + tulisAngka(p[PENGATURAN.kolomNilaiKedua])
+      PENGATURAN.labelNilaiKedua + ': ' + tulisAngka(p[PENGATURAN.kolomNilaiKedua]) + '<br>' +
+      '<em>Titik ini bukan lokasi banjir.</em>'
     );
     penanda.addTo(lapisanTitik);
     penandaPerId.set(String(p[PENGATURAN.kolomPengenal]), penanda);
